@@ -1,7 +1,7 @@
 class Solution {
     public List<List<Integer>> fourSum(int[] nums, int target)
     {
-        //generalised k sum using recursive approach.
+        //generalised k sum using recursive approach
         Arrays.sort(nums);
         int k = 4;
         List<List<Integer>> res = ksum_(nums,target,0,k);
